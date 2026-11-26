@@ -56,3 +56,11 @@ IIID2.show(objects,(0,0,0),3840,1920)
 # Example示例
 example1.py is an example of cv3d about a kind of pendulum.
 example1.py是cv3d的一个示例，与一种摆有关。
+
+## Automatically rendered gallery / 自动渲染
+
+[![Render gallery](https://github.com/Kevin0412/OpenCV_3D/actions/workflows/render-gallery.yml/badge.svg)](https://github.com/Kevin0412/OpenCV_3D/actions/workflows/render-gallery.yml)
+
+![Projection gallery](docs/generated/gallery.webp)
+
+Actual renders from cv3d.IIID and IIID2: orthographic, perspective, panoramic projection and rotation animation. [Workflow artifacts](https://github.com/Kevin0412/OpenCV_3D/actions).
